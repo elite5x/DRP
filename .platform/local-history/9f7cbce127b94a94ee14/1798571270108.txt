@@ -1,0 +1,17 @@
+DRP is ESP based, sound prosthetic this hardware:
+1 ESP32-S3-DevKitC-1
+1 Microchip ATECC608C
+and DRP based GökMD models **State Space - S4 Based** and GökMD traning from **PhysioNet**
+**software** 
+1 DRP Mobile 
+**Description for DRP Mobile**: DRP Mobile is Flutter/Jetpack Compose based app
+
+**Architecture**:
+.git
+github.com/worklows/build.yml
+gökmd/ml
+Firmware/
+LICENSE.md
+
+
+

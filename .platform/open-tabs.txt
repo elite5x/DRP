@@ -1,0 +1,5 @@
+#v2
+2
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/DRP/docs/SECURITY.md	0	0	text
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/DRP/docs/README.md	535	7	preview
+/storage/emulated/0/Android/data/com.tyron.code/files/codeassist/projects/DRP/README.md	0	0	text

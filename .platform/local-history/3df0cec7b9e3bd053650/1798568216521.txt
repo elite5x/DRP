@@ -1,0 +1,13 @@
+DRP Security:
+
+Venifer Ed25519
+World 1 and World 2 (World Contorller)
+and as a supporter secure element 
+secure element is endcrpyting datas and memory for AES 
+World 2 (Secure Gateway)
+World 2 is stores public keys and private information 
+World 1 (Secure Venifed Platform)
+World 1 is running models powered by PyTorch and ESP-DL
+and OTA updates:
+OTA updates->Phone->Bluetooth->DRP->venifing->true->OTA Updates Service and A/B have a problem system auto-rollback
+False->deleting OTA packages
